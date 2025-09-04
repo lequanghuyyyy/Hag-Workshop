@@ -1,0 +1,211 @@
+// Màu chủ đạo dashboard-template
+$sidebar-bg: #234032;
+$sidebar-text: #fff;
+$main-bg: #f9f6f2;
+$card-bg: #fff;
+$card-border-radius: 16px;
+$button-bg: #f6d48f;
+$button-text: #234032;
+$button-hover-bg: #eec97a;
+$title-text: #234032;
+
+.dashboard-container {
+  padding: 24px;
+  background: $main-bg;
+  border-radius: $card-border-radius;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* Tiêu đề đẹp hơn */
+.dashboard-title {
+  background: $button-bg;
+  border-radius: 12px 12px 0 0;
+  display: inline-block;
+  padding: 0px 20px;
+  .text {
+    font-size: 23px;
+    font-weight: 500;
+    color: $title-text;
+  }
+}
+
+/* Nút Create New Brand */
+.btn-create {
+  background: $button-bg;
+  border-color: $button-bg;
+  color: $button-text;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 24px;
+  padding: 10px 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  &:hover {
+    background: $button-hover-bg;
+    border-color: $button-hover-bg;
+    color: $button-text;
+  }
+}
+
+/* Xử lý text quá dài trong bảng */
+.truncate-text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 120px;
+}
+
+/* Scroll ngang khi có quá nhiều cột */
+.ant-table {
+  overflow-x: auto;
+  background: $card-bg;
+  border-radius: $card-border-radius;
+}
+
+.ant-table-thead > tr > th {
+  background: $sidebar-bg;
+  color: $sidebar-text;
+  font-weight: bold;
+  text-align: center;
+  font-size: 16px;
+}
+
+.ant-table-tbody > tr > td {
+  text-align: center;
+  font-size: 15px;
+  color: $title-text;
+}
+
+.ant-modal {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  .ant-modal-content {
+    padding: 24px;
+    background: #fff;
+    border-radius: 16px;
+  }
+  .ant-modal-header {
+    width: 90%;
+    margin: 0 auto;
+    background: $button-bg;
+    color: $title-text;
+    border-radius: 16px 16px 0 0;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 16px;
+  }
+  .ant-modal-title {
+    color: $title-text;
+  }
+  .ant-modal-body {
+    padding: 24px;
+    background: #fff;
+  }
+}
+
+// Tùy chỉnh Footer
+.ant-modal-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background: #f1f1f1;
+  border-radius: 0 0 16px 16px;
+  .cancel-btn {
+    background: #e96a6a;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-weight: bold;
+    &:hover {
+      background: #c94a4a;
+    }
+  }
+  .submit-btn {
+    background: $button-bg;
+    color: $button-text;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-weight: bold;
+    &:hover {
+      background: $button-hover-bg;
+    }
+  }
+}
+
+// Tùy chỉnh Form Item
+.ant-form-item {
+  label {
+    font-weight: 600;
+    color: $title-text;
+  }
+  input {
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 16px;
+  }
+  .ant-select {
+    border-radius: 8px;
+  }
+}
+
+// Nút Update - Xanh dương gradient
+.btn-update {
+  background: $sidebar-bg;
+  color: #fff;
+  border: none;
+  border-radius: 24px;
+  padding: 10px 24px;
+  font-weight: bold;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  .anticon {
+    font-size: 18px;
+    background: #fff;
+    color: $sidebar-bg;
+    border-radius: 50%;
+    padding: 6px;
+  }
+  &:hover {
+    background: #1d3327;
+    color: #fff;
+  }
+}
+
+// Nút Delete - Đỏ cam gradient
+.btn-delete {
+  background: #e96a6a;
+  color: #fff;
+  border: none;
+  border-radius: 24px;
+  padding: 10px 24px;
+  font-weight: bold;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  .anticon {
+    font-size: 18px;
+    background: #fff;
+    color: #e96a6a;
+    border-radius: 50%;
+    padding: 6px;
+  }
+  &:hover {
+    background: #c94a4a;
+    color: #fff;
+  }
+}
